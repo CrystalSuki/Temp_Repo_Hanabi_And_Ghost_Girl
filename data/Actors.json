@@ -1,0 +1,10 @@
+[
+null,
+{"id":1,"battlerName":"","characterIndex":0,"characterName":"$结城花火-1","classId":1,"equips":[0,0,0,0,0],"faceIndex":1,"faceName":"shina","traits":[],"initialLevel":1,"maxLevel":99,"name":"结城花火","nickname":"","note":"","profile":""},
+{"id":2,"battlerName":"","characterIndex":0,"characterName":"$姬川祈","classId":1,"equips":[0,0,0,0,0],"faceIndex":0,"faceName":"","traits":[],"initialLevel":1,"maxLevel":99,"name":"姬川祈","nickname":"","note":"","profile":""},
+{"id":3,"battlerName":"","characterIndex":0,"characterName":"$椎名真绪","classId":1,"equips":[0,0,0,0,0],"faceIndex":2,"faceName":"mao","traits":[],"initialLevel":1,"maxLevel":99,"name":"椎名真绪","nickname":"","note":"","profile":""},
+{"id":4,"battlerName":"","characterIndex":0,"characterName":"$清水爱乃","classId":1,"equips":[0,0,0,0,0],"faceIndex":4,"faceName":"aino","traits":[],"initialLevel":1,"maxLevel":99,"name":"清水爱乃","nickname":"","note":"","profile":""},
+{"id":5,"battlerName":"","characterIndex":0,"characterName":"$NPC-02","classId":1,"equips":[0,0,0,0,0],"faceIndex":0,"faceName":"","traits":[],"initialLevel":1,"maxLevel":99,"name":"来栖希","nickname":"","note":"","profile":""},
+{"id":6,"battlerName":"","characterIndex":0,"characterName":"!$motorbike1-1","classId":1,"equips":[0,0,0,0,0],"faceIndex":0,"faceName":"","traits":[],"initialLevel":1,"maxLevel":99,"name":"摩托车","nickname":"","note":"","profile":""},
+{"id":7,"battlerName":"","characterIndex":0,"characterName":"$汐宫九华%(4)","classId":1,"equips":[0,0,0,0,0],"faceIndex":1,"faceName":"shina","traits":[],"initialLevel":1,"maxLevel":99,"name":"汐宫九华","nickname":"","note":"","profile":""}
+]
